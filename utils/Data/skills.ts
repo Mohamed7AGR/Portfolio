@@ -1,0 +1,17 @@
+export const skillsData = [
+  "HTML",
+  "CSS",
+  "Javascript",
+  "Typescript",
+  "React",
+  "Next JS",
+  "Tailwind",
+  "MySQL",
+  "Firebase",
+  "Git",
+  "Figma",
+  "Bootstrap",
+  "MaterialUI",
+  "Shadcn UI",
+  "Canva",
+];

@@ -1,0 +1,45 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# production build output (if any tooling uses it)
+dist/
+build/
+
+# caches
+.turbo/
+.cache/
+.parcel-cache/
+.eslintcache
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# env files (secrets)
+.env
+.env.*
+!.env.example
+
+# local tooling / OS
+.DS_Store
+Thumbs.db
+
+# editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# test/coverage
+coverage/
+.nyc_output/
+
+# misc
+*.tsbuildinfo
